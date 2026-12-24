@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>POPICEYT — Official Website</title>
-<meta name="description" content="POPICEYT Jamaican Artist Pop R&B Hip-Hop Dancehall Dubai. Music, visualizers, freestyles and bookings.">
+<title>POPICEYT | Official Website — Music, Videos & Bookings</title>
+<meta name="description" content="POPICEYT official website. Music, videos, visualizers, photos, artist bio and bookings. Jamaican Artist | Pop, R&B, Hip-Hop & Dancehall | Dubai.">
 <link rel="canonical" href="https://popiceyt.com/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://popiceyt.com/">
@@ -50,9 +50,26 @@ footer{text-align:center;color:#93c5fd;padding:22px 0 4px;line-height:1.7}
 .video{display:block;text-decoration:none;overflow:hidden;border-radius:18px;border:1px solid rgba(255,255,255,.12);background:#030812}
 .video img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block}
 .video span{display:block;padding:14px;font-weight:900}
+.social-icons{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin:18px 0 4px}
+.social-icons a{width:52px;height:52px;border-radius:50%;display:grid;place-items:center;background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.2);text-decoration:none;font-weight:900;font-size:19px}
+.social-icons a:hover{background:#38bdf8;color:#04111f}
+form{display:grid;gap:12px;max-width:620px;margin:18px auto 0;text-align:left}
+label{font-weight:800;color:#dbeafe}
+input,textarea{width:100%;margin-top:6px;padding:14px;border-radius:12px;border:1px solid rgba(255,255,255,.2);background:rgba(3,8,18,.55);color:#fff;font:inherit}
+textarea{min-height:130px;resize:vertical}
+button{padding:15px 20px;border:0;border-radius:14px;background:#e11d48;color:#fff;font:inherit;font-weight:900;cursor:pointer}
+body{background:#030812}
+.topnav{position:sticky;top:0;z-index:10;display:flex;justify-content:space-between;align-items:center;gap:14px;padding:14px 20px;background:rgba(3,8,18,.88);backdrop-filter:blur(14px);border-bottom:1px solid rgba(255,255,255,.1)}
+.topnav strong{letter-spacing:2px}.topnav nav{display:flex;gap:16px;flex-wrap:wrap}.topnav a{text-decoration:none;color:#dbeafe;font-weight:800}
+.hero{position:relative;overflow:hidden;border-radius:30px;padding:54px 20px 38px;background:linear-gradient(rgba(3,8,18,.25),rgba(3,8,18,.88)),url('photo-blue.jpg') center 18%/cover no-repeat;border:1px solid rgba(56,189,248,.35)}
+.avatar{width:150px;border-radius:50%}
+.embed{width:100%;aspect-ratio:16/9;border:0;border-radius:18px;background:#000}
+.player{height:166px;aspect-ratio:auto}
 </style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"MusicGroup","name":"POPICEYT","url":"https://popiceyt.com/","image":"https://popiceyt.com/cover.jpg","email":"booking@popiceyt.com","genre":["Hip-Hop","R&B","Pop","Dancehall"],"sameAs":["https://www.youtube.com/@POPICEYT","https://www.instagram.com/popiceyt","https://www.tiktok.com/@popiceyt","https://soundcloud.com/popiceyt","https://www.facebook.com/popiceyt.music","https://x.com/popiceyt","https://www.threads.com/@popiceyt"]}</script>
 </head>
 <body>
+<div class="topnav"><strong>POPICEYT</strong><nav><a href="#music">Music</a><a href="#videos">Videos</a><a href="#photos">Photos</a><a href="#about">Bio</a><a href="#booking">Booking</a></nav></div>
 <main class="wrap">
 <header class="hero">
 <img class="avatar" src="cover.jpg" alt="POPICEYT blue outfit artist photo">
@@ -68,11 +85,22 @@ footer{text-align:center;color:#93c5fd;padding:22px 0 4px;line-height:1.7}
 <a class="btn" href="https://x.com/popiceyt">X @popiceyt</a>
 <a class="btn" href="https://www.threads.com/@popiceyt">Threads @popiceyt</a>
 </nav>
+<div class="social-icons" aria-label="POPICEYT social media">
+<a href="https://www.youtube.com/@POPICEYT" aria-label="YouTube" title="YouTube">▶</a>
+<a href="https://www.instagram.com/popiceyt" aria-label="Instagram" title="Instagram">◎</a>
+<a href="https://www.tiktok.com/@popiceyt" aria-label="TikTok" title="TikTok">♪</a>
+<a href="https://www.facebook.com/popiceyt.music" aria-label="Facebook" title="Facebook">f</a>
+<a href="https://soundcloud.com/popiceyt" aria-label="SoundCloud" title="SoundCloud">☁</a>
+</div>
 </header>
 
-<section>
+<section id="music">
 <h2>Music</h2>
 <p>Original music from Dubai to the world — hip-hop, R&amp;B, pop and Caribbean/dancehall energy.</p>
+<div class="grid">
+<div class="card"><h3>Watch JUMP</h3><iframe class="embed" src="https://www.youtube.com/embed/zsuBPsJWVVE" title="POPICEYT - JUMP Official Cartoon Video" loading="lazy" allowfullscreen></iframe></div>
+<div class="card"><h3>Listen Sunrise</h3><iframe class="embed player" src="https://w.soundcloud.com/player/?url=https%3A%2F%2Fon.soundcloud.com%2FIYdG5YAaNkLJkvuym3&color=%2338bdf8&auto_play=false&hide_related=true&show_comments=false&show_user=true&show_reposts=false" title="POPICEYT Sunrise on SoundCloud" loading="lazy"></iframe><p style="margin-top:10px">Official Sunrise release coming soon.</p></div>
+</div>
 <div class="grid">
 <article class="card"><h3>Sunrise</h3><p>Love, hope and summertime. Official release coming soon.</p><a href="https://on.soundcloud.com/IYdG5YAaNkLJkvuym3">Listen on SoundCloud</a></article>
 <article class="card"><h3>JUMP</h3><p>Dancehall energy, hook first. Watch the visualizer and freestyles on socials.</p><a href="https://www.tiktok.com/@popiceyt">Watch on TikTok</a></article>
@@ -81,7 +109,7 @@ footer{text-align:center;color:#93c5fd;padding:22px 0 4px;line-height:1.7}
 </div>
 </section>
 
-<section>
+<section id="videos">
 <h2>Videos &amp; Visualizers</h2>
 <p>Watch POPICEYT visualizers, freestyles and performances.</p>
 <div class="videos">
@@ -91,7 +119,7 @@ footer{text-align:center;color:#93c5fd;padding:22px 0 4px;line-height:1.7}
 </div>
 </section>
 
-<section>
+<section id="photos">
 <h2>Photos</h2>
 <p>The POPICEYT look — blue Ace, red stage energy and artist portraits.</p>
 <div class="gallery">
@@ -102,9 +130,9 @@ footer{text-align:center;color:#93c5fd;padding:22px 0 4px;line-height:1.7}
 </div>
 </section>
 
-<section>
+<section id="about">
 <h2>About POPICEYT</h2>
-<p>POPICEYT is a Dubai-based artist making English-language hip-hop, R&amp;B, pop and Caribbean/dancehall-style music for the US, Jamaica, Europe and the world. Self-managed and self-promoted, he writes originals including Sunrise, JUMP, Signal, Feel Nice and Freak Friday, and performs cover/tribute songs in the style of Michael Jackson, Tupac, Chris Brown, Justin Bieber and Jason Derulo.</p>
+<p>POPICEYT is a Dubai-based artist making English-language hip-hop, R&amp;B, pop and Caribbean/dancehall-style music with a Jamaica, New York and Dubai connection, for the US, Jamaica, Europe and the world. Self-managed and self-promoted, he writes originals including Sunrise, JUMP, Signal, Feel Nice and Freak Friday, and performs cover/tribute songs in the style of Michael Jackson, Tupac, Chris Brown, Justin Bieber and Jason Derulo.</p>
 <p style="margin-top:12px"><strong>I don't call myself an upcoming artist. I'm an artist.</strong></p>
 </section>
 
@@ -119,14 +147,28 @@ footer{text-align:center;color:#93c5fd;padding:22px 0 4px;line-height:1.7}
 </ul>
 </section>
 
-<section class="booking">
+<section class="booking" id="booking">
 <h2>Bookings &amp; Collabs</h2>
 <p>Email POPICEYT for bookings, collaborations, press and performance opportunities.</p>
-<p style="margin-top:14px"><a class="email" href="mailto:popiceyt696@gmail.com">popiceyt696@gmail.com</a></p>
+<p style="margin-top:14px"><a class="email" href="mailto:booking@popiceyt.com">booking@popiceyt.com</a></p>
 <div class="buttons">
-<a class="btn primary" href="mailto:popiceyt696@gmail.com">Book POPICEYT</a>
+<a class="btn primary" href="mailto:booking@popiceyt.com">Book POPICEYT</a>
 <a class="btn" href="https://www.instagram.com/popiceyt">DM on Instagram</a>
 </div>
+<form id="booking-form">
+<label>Your name<input name="name" required autocomplete="name" placeholder="Your name"></label>
+<label>Your email<input name="email" type="email" required autocomplete="email" placeholder="you@example.com"></label>
+<label>Event / opportunity<input name="event" placeholder="Hotel, lounge, festival, collab..."></label>
+<label>Message<textarea name="message" required placeholder="Tell POPICEYT about the booking or collaboration"></textarea></label>
+<button type="submit">Send booking enquiry</button>
+</form>
+<script>
+document.getElementById('booking-form').addEventListener('submit',function(e){e.preventDefault();var f=new FormData(e.target);var subject=encodeURIComponent('POPICEYT booking enquiry - '+(f.get('event')||'Opportunity'));var body=encodeURIComponent('Name: '+f.get('name')+'
+Email: '+f.get('email')+'
+Event/opportunity: '+(f.get('event')||'')+'
+
+'+f.get('message'));window.location.href='mailto:booking@popiceyt.com?subject='+subject+'&body='+body;});
+</script>
 </section>
 
 <footer>

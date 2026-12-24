@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://popiceyt.com/sitemap.xml
