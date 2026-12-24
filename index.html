@@ -1,45 +1,138 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>POPICEYT — Official</title>
-<meta name="description" content="POPICEYT official page — YouTube, Instagram, TikTok, SoundCloud and booking.">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>POPICEYT — Official Website</title>
+<meta name="description" content="POPICEYT Jamaican Artist Pop R&B Hip-Hop Dancehall Dubai. Music, visualizers, freestyles and bookings.">
 <link rel="canonical" href="https://popiceyt.com/">
 <meta property="og:type" content="website">
-<meta property="og:title" content="POPICEYT — Official">
-<meta property="og:description" content="POPICEYT official page — watch, follow, listen and book.">
 <meta property="og:url" content="https://popiceyt.com/">
+<meta property="og:title" content="POPICEYT — Official Website">
+<meta property="og:description" content="Stream POPICEYT music, watch visualizers and freestyles, and book POPICEYT.">
 <meta property="og:image" content="https://popiceyt.com/cover.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="POPICEYT — Official">
-<meta name="twitter:description" content="POPICEYT official page — watch, follow, listen and book.">
+<meta name="twitter:title" content="POPICEYT — Official Website">
+<meta name="twitter:description" content="POPICEYT music, visualizers, freestyles and bookings.">
 <meta name="twitter:image" content="https://popiceyt.com/cover.jpg">
 <style>
-*{box-sizing:border-box}
-body{margin:0;font-family:Arial,Helvetica,sans-serif;background:radial-gradient(circle at 50% 0,#123a7a 0,#071426 45%,#03070f 100%);color:#fff;min-height:100vh;display:flex;align-items:center;justify-content:center;text-align:center;padding:2rem 1rem}
-main{width:min(560px,100%)}
-.cover{width:min(340px,85vw);aspect-ratio:1;object-fit:cover;border-radius:24px;border:2px solid rgba(125,211,252,.8);box-shadow:0 0 45px rgba(37,99,235,.75),0 24px 60px rgba(0,0,0,.6)}
-h1{font-size:clamp(2.6rem,10vw,4.5rem);letter-spacing:.14em;margin:1.4rem 0 .4rem;text-shadow:0 0 24px rgba(56,189,248,.9)}
-.tag{color:#bfdbfe;letter-spacing:.28em;text-transform:uppercase;margin:0 0 2rem;font-size:.85rem}
-a{display:block;margin:.8rem auto;padding:1rem 1.5rem;max-width:380px;border:1px solid rgba(147,197,253,.9);border-radius:999px;color:#fff;text-decoration:none;font-weight:700;background:rgba(15,45,90,.55);transition:.2s}
-a:hover,a:focus{background:#38bdf8;color:#03101f;transform:translateY(-2px)}
-.yt{background:#e11d48;border-color:#fda4af}
-.yt:hover,.yt:focus{background:#fff;color:#be123c}
-footer{color:#93c5fd;margin-top:2rem;font-size:.85rem}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;background:radial-gradient(circle at top,#12365f 0,#07111f 48%,#030812 100%);color:#fff;min-height:100vh}
+a{color:inherit}
+.wrap{width:min(1040px,100%);margin:0 auto;padding:28px 18px 44px}
+.hero{text-align:center;padding:22px 0 30px}
+.avatar{width:min(320px,82vw);aspect-ratio:1;object-fit:cover;border-radius:28px;border:3px solid #38bdf8;box-shadow:0 24px 70px rgba(0,0,0,.45);margin-bottom:20px}
+h1{font-size:clamp(42px,9vw,76px);letter-spacing:3px;line-height:1}
+.bio{margin:16px auto 0;max-width:620px;color:#dbeafe;font-size:18px;line-height:1.65}
+.tag{display:inline-block;margin-top:16px;padding:8px 14px;border:1px solid rgba(56,189,248,.55);border-radius:999px;color:#bae6fd;font-weight:700}
+.buttons{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin:26px 0 8px}
+.btn{display:inline-block;padding:14px 20px;border-radius:14px;background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.18);text-decoration:none;font-weight:800}
+.btn.primary{background:#e11d48;border-color:#fb7185}
+.btn:hover{transform:translateY(-2px);background:#38bdf8;color:#04111f}
+section{background:rgba(255,255,255,.055);border:1px solid rgba(255,255,255,.11);border-radius:22px;padding:24px;margin:18px 0}
+h2{font-size:28px;margin-bottom:14px}
+p{color:#dbeafe;line-height:1.7}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px;margin-top:16px}
+.card{background:rgba(3,8,18,.45);border:1px solid rgba(255,255,255,.1);border-radius:18px;padding:18px}
+.card h3{font-size:21px;margin-bottom:8px}
+.card p{font-size:15px}
+.card a{display:inline-block;margin-top:12px;color:#7dd3fc;font-weight:800;text-decoration:none}
+.list{padding-left:20px;color:#dbeafe;line-height:1.8}
+.booking{text-align:center}
+.email{font-size:clamp(18px,4vw,24px);font-weight:900;color:#7dd3fc;text-decoration:none;word-break:break-word}
+footer{text-align:center;color:#93c5fd;padding:22px 0 4px;line-height:1.7}
+.small{font-size:14px;color:#bfdbfe}
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:14px;margin-top:16px}
+.gallery figure{overflow:hidden;border-radius:18px;border:1px solid rgba(255,255,255,.12);background:#030812}
+.gallery img{width:100%;height:330px;object-fit:cover;object-position:top center;display:block}
+.gallery figcaption{padding:11px 13px;color:#dbeafe;font-weight:700}
+.videos{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px;margin-top:16px}
+.video{display:block;text-decoration:none;overflow:hidden;border-radius:18px;border:1px solid rgba(255,255,255,.12);background:#030812}
+.video img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block}
+.video span{display:block;padding:14px;font-weight:900}
 </style>
 </head>
 <body>
-<main>
-<img class="cover" src="cover.jpg" alt="POPICEYT blue Ace cover artwork">
-<h1>POPICEYT</h1>
-<p class="tag">Official page</p>
-<a class="yt" href="https://www.youtube.com/@POPICEYT">▶ Watch on YouTube @POPICEYT</a>
-<a href="https://www.instagram.com/popiceyt">Instagram @popiceyt</a>
-<a href="https://www.tiktok.com/@popiceyt">TikTok @popiceyt</a>
-<a href="https://soundcloud.com/popiceyt">SoundCloud @popiceyt</a>
-<a href="mailto:popiceyt696@gmail.com">Booking: popiceyt696@gmail.com</a>
-<footer>© POPICEYT · popiceyt.com</footer>
+<main class="wrap">
+<header class="hero">
+<img class="avatar" src="cover.jpg" alt="POPICEYT blue outfit artist photo">
+<h1>POPICEYT 🤘🏼</h1>
+<p class="bio">🎤 Jamaican Artist | Pop, R&amp;B, Hip-Hop &amp; Dancehall<br>✍🏽 Songwriter | Dubai<br>📩 Bookings &amp; collabs: DM</p>
+<span class="tag">Official Website • popiceyt.com</span>
+<nav class="buttons" aria-label="POPICEYT links">
+<a class="btn primary" href="https://www.youtube.com/@POPICEYT">▶ Watch on YouTube @POPICEYT</a>
+<a class="btn" href="https://www.instagram.com/popiceyt">Instagram @popiceyt</a>
+<a class="btn" href="https://www.tiktok.com/@popiceyt">TikTok @popiceyt</a>
+<a class="btn" href="https://soundcloud.com/popiceyt">SoundCloud @popiceyt</a>
+<a class="btn" href="https://www.facebook.com/popiceyt.music">Facebook</a>
+<a class="btn" href="https://x.com/popiceyt">X @popiceyt</a>
+<a class="btn" href="https://www.threads.com/@popiceyt">Threads @popiceyt</a>
+</nav>
+</header>
+
+<section>
+<h2>Music</h2>
+<p>Original music from Dubai to the world — hip-hop, R&amp;B, pop and Caribbean/dancehall energy.</p>
+<div class="grid">
+<article class="card"><h3>Sunrise</h3><p>Love, hope and summertime. Official release coming soon.</p><a href="https://on.soundcloud.com/IYdG5YAaNkLJkvuym3">Listen on SoundCloud</a></article>
+<article class="card"><h3>JUMP</h3><p>Dancehall energy, hook first. Watch the visualizer and freestyles on socials.</p><a href="https://www.tiktok.com/@popiceyt">Watch on TikTok</a></article>
+<article class="card"><h3>Signal</h3><p>Coming soon. Follow @popiceyt for the first drop.</p><a href="https://www.instagram.com/popiceyt">Follow on Instagram</a></article>
+<article class="card"><h3>Feel Nice</h3><p>Coming soon on official streaming platforms.</p><a href="https://www.youtube.com/@POPICEYT">Subscribe on YouTube</a></article>
+</div>
+</section>
+
+<section>
+<h2>Videos &amp; Visualizers</h2>
+<p>Watch POPICEYT visualizers, freestyles and performances.</p>
+<div class="videos">
+<a class="video" href="https://www.youtube.com/@POPICEYT"><img src="sunrise.jpg" alt="POPICEYT Sunrise visual"><span>▶ Sunrise</span></a>
+<a class="video" href="https://www.facebook.com/popiceyt.music"><img src="jump.jpg" alt="POPICEYT JUMP visual"><span>▶ JUMP</span></a>
+<a class="video" href="https://www.youtube.com/@POPICEYT"><img src="signal.jpg" alt="POPICEYT Signal visual"><span>▶ Signal</span></a>
+</div>
+</section>
+
+<section>
+<h2>Photos</h2>
+<p>The POPICEYT look — blue Ace, red stage energy and artist portraits.</p>
+<div class="gallery">
+<figure><img src="photo-blue.jpg" alt="POPICEYT blue outfit"><figcaption>Blue Ace</figcaption></figure>
+<figure><img src="photo-red.jpg" alt="POPICEYT red stage-style promo visual"><figcaption>Red Stage Promo</figcaption></figure>
+<figure><img src="photo-2.jpg" alt="POPICEYT artist portrait"><figcaption>POPICEYT</figcaption></figure>
+<figure><img src="photo-3.jpg" alt="POPICEYT artist portrait"><figcaption>Dubai Artist</figcaption></figure>
+</div>
+</section>
+
+<section>
+<h2>About POPICEYT</h2>
+<p>POPICEYT is a Dubai-based artist making English-language hip-hop, R&amp;B, pop and Caribbean/dancehall-style music for the US, Jamaica, Europe and the world. Self-managed and self-promoted, he writes originals including Sunrise, JUMP, Signal, Feel Nice and Freak Friday, and performs cover/tribute songs in the style of Michael Jackson, Tupac, Chris Brown, Justin Bieber and Jason Derulo.</p>
+<p style="margin-top:12px"><strong>I don't call myself an upcoming artist. I'm an artist.</strong></p>
+</section>
+
+<section id="press">
+<h2>Press / Booking EPK</h2>
+<ul class="list">
+<li>Available Fridays all day and night for meeting, audition, showcase and performance.</li>
+<li>Flexible setlist for hotels, restaurants, lounges, clubs, private events and festivals.</li>
+<li>Originals plus cover/tribute songs your audience loves.</li>
+<li>Short guest set starting fee negotiable around 500–700 AED — prefer to discuss.</li>
+<li>Self-managed artist. No fake management email.</li>
+</ul>
+</section>
+
+<section class="booking">
+<h2>Bookings &amp; Collabs</h2>
+<p>Email POPICEYT for bookings, collaborations, press and performance opportunities.</p>
+<p style="margin-top:14px"><a class="email" href="mailto:popiceyt696@gmail.com">popiceyt696@gmail.com</a></p>
+<div class="buttons">
+<a class="btn primary" href="mailto:popiceyt696@gmail.com">Book POPICEYT</a>
+<a class="btn" href="https://www.instagram.com/popiceyt">DM on Instagram</a>
+</div>
+</section>
+
+<footer>
+<p><strong>POPICEYT</strong> • @popiceyt • Dubai</p>
+<p class="small">Official website: popiceyt.com</p>
+</footer>
 </main>
 </body>
 </html>
